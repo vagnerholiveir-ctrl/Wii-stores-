@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "ws-001",
+      "title": "Homebrew Launcher Teste",
+      "category": "WII",
+      "filename": "homebrew_launcher_teste.dol",
+      "download_url": "http://vimm.net/vault/Wii/files/homebrew_launcher_teste.dol",
+      "size_bytes": 1572864
+    },
+    {
+      "id": "ws-002",
+      "title": "Utilitario de Rede Teste",
+      "category": "UTIL",
+      "filename": "utilitario_rede_teste.zip",
+      "download_url": "http://vimm.net/vault/Wii",
+      "size_bytes": 786432
+    },
+    {
+      "id": "ws-003",
+      "title": "Emulador Open-Source Teste",
+      "category": "EMU",
+      "filename": "emulador_opensource_teste.dol",
+      "download_url": "http://wii-stores.net/files/emulador_opensource_teste.dol",
+      "size_bytes": 3145728
+    }
+  ]
+}

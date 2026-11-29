@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>Wii stores</name>
+  <coder>vagnerholiveir-ctrl</coder>
+  <version>1.0.0</version>
+  <release_date>20261128000000</release_date>
+  <short_description>Canal de catalogo e download direto no Wii</short_description>
+  <long_description>Navegue pelo catalogo JSON e baixe arquivos diretamente para o HD USB ou cartao SD do Nintendo Wii com verificacao de espaco e gravacao segura.</long_description>
+</app>
